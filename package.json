@@ -1,0 +1,36 @@
+{
+  "name": "revenue-pulse",
+  "version": "1.0.0",
+  "description": "Daily revenue & profit dashboard in Telegram: net sales, refunds, ad spend, COGS, fees and net profit from Shopify, Stripe, Meta Ads and Google Ads.",
+  "type": "module",
+  "bin": {
+    "revpulse": "bin/revpulse.js"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node bin/revpulse.js schedule",
+    "report": "node bin/revpulse.js report",
+    "demo": "node bin/revpulse.js report --demo --dry-run",
+    "doctor": "node bin/revpulse.js doctor",
+    "test": "node --test --test-reporter=spec \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "shopify",
+    "stripe",
+    "telegram",
+    "profit",
+    "revenue",
+    "ecommerce",
+    "meta-ads",
+    "google-ads",
+    "dashboard"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.6.1"
+  }
+}
